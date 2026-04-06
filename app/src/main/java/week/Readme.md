@@ -1,0 +1,2 @@
+saya menggunakan abstract di class Employee karena pada class seperti Salaried dan Hourly memiliki hubungan yang sama yang dapat diwariskan dari class Employee.
+Saya menggunakan interface pada payable karena 
